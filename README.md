@@ -34,6 +34,8 @@ Frontend runs at http://localhost:5173 and proxies /api to backend.
 - dev: integration branch
 - feature/*: short-lived feature branches
 
+Deployed via GitHub Pages.
+
 
 **DevOps：**
 不同的分支：
