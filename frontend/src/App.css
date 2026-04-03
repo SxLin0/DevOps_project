@@ -1,0 +1,12 @@
+.page {
+    max-width: 720px;
+    margin: 80px auto;
+    padding: 24px;
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.message {
+    padding: 12px 16px;
+    border-radius: 8px;
+    background: #f2f4f8;
+}
